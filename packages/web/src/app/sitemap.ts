@@ -29,6 +29,7 @@ const STATIC_ROUTES: StaticRoute[] = [
   { path: "/about/values", changeFrequency: "yearly", priority: 0.6 },
   { path: "/about/format", changeFrequency: "yearly", priority: 0.6 },
   { path: "/contact", changeFrequency: "yearly", priority: 0.6 },
+  { path: "/shop", changeFrequency: "monthly", priority: 0.5 },
   { path: "/privacy", changeFrequency: "yearly", priority: 0.3 },
   { path: "/terms", changeFrequency: "yearly", priority: 0.3 },
   { path: "/terms-of-sale", changeFrequency: "yearly", priority: 0.3 },

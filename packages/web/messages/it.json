@@ -42,6 +42,7 @@
     "articles": "Articoli",
     "thingsWeLike": "Cose che ci piacciono",
     "debriefingCube": "Cubo di debriefing",
+    "shop": "Negozio",
     "about": "Chi siamo",
     "ourStory": "La nostra storia",
     "ourValues": "I nostri valori",
@@ -56,6 +57,7 @@
     "home": "Inizio",
     "about": "Chi siamo",
     "contact": "Contatti",
+    "shop": "Negozio",
     "ourEvents": "I nostri eventi",
     "ourPlayers": "I nostri giocatori",
     "ourGames": "I nostri giochi",
@@ -2435,5 +2437,52 @@
     "viewPhotos": "Visualizza le foto",
     "jumpToYear": "Vai all'anno",
     "highlights": "Momenti salienti"
+  },
+  "shop": {
+    "title": "Prodotti <logo></logo>",
+    "description": "Indossa il tuo amore per il gioco. Tutto è stampato su richiesta da Spreadshirt e spedito direttamente a te.",
+    "buy": "Acquista su Spreadshirt",
+    "front": "Davanti",
+    "back": "Dietro",
+    "chooseView": "Scegli una vista: {name}",
+    "note": "Ordine, pagamento, taglie e spedizione sono gestiti da Spreadshirt. Sul loro sito vedi i prezzi nella tua valuta.",
+    "products": {
+      "tShirt": {
+        "name": "T-shirt",
+        "description": "T-shirt nera con un piccolo logo #play14 sul petto e uno grande sulla schiena."
+      },
+      "hoody": {
+        "name": "Felpa con cappuccio",
+        "description": "Felpa nera con cappuccio e un grande logo #play14 sul davanti."
+      },
+      "zipHoody": {
+        "name": "Felpa con zip",
+        "description": "Felpa biologica con cappuccio e zip, con un grande logo #play14 sulla schiena."
+      },
+      "cap": {
+        "name": "Cappellino",
+        "description": "Cappellino da baseball nero in cotone biologico per bambini, con un grande logo #play14 sul davanti."
+      },
+      "mug": {
+        "name": "Tazza bianca",
+        "description": "Tazza panoramica bianca con manico e bordo arancioni e il logo colorato #play14 tutto intorno."
+      },
+      "blackMug": {
+        "name": "Tazza nera",
+        "description": "Tazza panoramica nera con il logo colorato #play14 tutto intorno."
+      },
+      "bottle": {
+        "name": "Borraccia",
+        "description": "Borraccia termica in acciaio inox da 500 ml con il logo colorato #play14 tutto intorno."
+      },
+      "beanie": {
+        "name": "Berretto",
+        "description": "Berretto invernale nero con il logo colorato #play14 ricamato sul risvolto."
+      },
+      "socks": {
+        "name": "Calzini",
+        "description": "Calzini da tennis neri con una fascia bianca e il logo colorato #play14."
+      }
+    }
   }
 }

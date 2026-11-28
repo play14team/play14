@@ -823,6 +823,7 @@
     "articles": "Artikel",
     "thingsWeLike": "Dinge, die wir mögen",
     "debriefingCube": "Debriefing-Würfel",
+    "shop": "Shop",
     "about": "Über uns",
     "ourStory": "Unsere Geschichte",
     "ourValues": "Unsere Werte",
@@ -837,6 +838,7 @@
     "home": "Startseite",
     "about": "Über uns",
     "contact": "Kontakt",
+    "shop": "Shop",
     "ourEvents": "Unsere Veranstaltungen",
     "ourPlayers": "Unsere Spieler",
     "ourGames": "Unsere Spiele",
@@ -2435,5 +2437,52 @@
     "viewPhotos": "Fotos ansehen",
     "jumpToYear": "Zum Jahr springen",
     "highlights": "Höhepunkte"
+  },
+  "shop": {
+    "title": "<logo></logo> Merchandise",
+    "description": "Zeig deine Liebe zum Spielen. Alles hier wird von Spreadshirt auf Bestellung gedruckt und direkt zu dir geschickt.",
+    "buy": "Bei Spreadshirt kaufen",
+    "front": "Vorne",
+    "back": "Hinten",
+    "chooseView": "Ansicht wählen: {name}",
+    "note": "Bestellung, Bezahlung, Größen und Versand laufen über Spreadshirt. Die Preise siehst du dort in deiner Landeswährung.",
+    "products": {
+      "tShirt": {
+        "name": "T-Shirt",
+        "description": "Schwarzes T-Shirt mit kleinem #play14-Logo auf der Brust und großem Logo auf dem Rücken."
+      },
+      "hoody": {
+        "name": "Hoodie",
+        "description": "Schwarzer Kapuzenpullover mit großem #play14-Logo auf der Vorderseite."
+      },
+      "zipHoody": {
+        "name": "Zip-Hoodie",
+        "description": "Bio-Kapuzenjacke mit Reißverschluss und großem #play14-Logo auf dem Rücken."
+      },
+      "cap": {
+        "name": "Cap",
+        "description": "Schwarzes Bio-Baseballcap für Kinder mit großem #play14-Logo auf der Vorderseite."
+      },
+      "mug": {
+        "name": "Weiße Tasse",
+        "description": "Weiße Panoramatasse mit orangefarbenem Henkel und Rand, rundum bedruckt mit dem bunten #play14-Logo."
+      },
+      "blackMug": {
+        "name": "Schwarze Tasse",
+        "description": "Schwarze Panoramatasse, rundum bedruckt mit dem bunten #play14-Logo."
+      },
+      "bottle": {
+        "name": "Trinkflasche",
+        "description": "Isolierte Edelstahlflasche (500 ml), rundum bedruckt mit dem bunten #play14-Logo."
+      },
+      "beanie": {
+        "name": "Mütze",
+        "description": "Schwarze Wintermütze mit dem bunten #play14-Logo als Stickerei auf dem Umschlag."
+      },
+      "socks": {
+        "name": "Socken",
+        "description": "Schwarze Tennissocken mit weißem Streifen und dem bunten #play14-Logo."
+      }
+    }
   }
 }

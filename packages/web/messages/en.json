@@ -42,6 +42,7 @@
     "articles": "Articles",
     "thingsWeLike": "Things we like",
     "debriefingCube": "Debriefing cube",
+    "shop": "Shop",
     "about": "About",
     "ourStory": "Our story",
     "ourValues": "Our values",
@@ -56,6 +57,7 @@
     "home": "Home",
     "about": "About",
     "contact": "Contact",
+    "shop": "Shop",
     "ourEvents": "Our events",
     "ourPlayers": "Our players",
     "ourGames": "Our games",
@@ -2435,5 +2437,52 @@
     "viewPhotos": "View photos",
     "jumpToYear": "Jump to year",
     "highlights": "Highlights"
+  },
+  "shop": {
+    "title": "<logo></logo> merchandise",
+    "description": "Wear your love of play. Everything here is printed on demand by Spreadshirt and shipped straight to you.",
+    "buy": "Buy on Spreadshirt",
+    "front": "Front",
+    "back": "Back",
+    "chooseView": "Choose a view of the {name}",
+    "note": "Ordering, payment, sizes and delivery are handled by Spreadshirt. Prices are shown in your local currency on their site.",
+    "products": {
+      "tShirt": {
+        "name": "T-shirt",
+        "description": "Black t-shirt with a small #play14 logo on the chest and a large one on the back."
+      },
+      "hoody": {
+        "name": "Hoodie",
+        "description": "Black hooded sweatshirt with a large #play14 logo on the front."
+      },
+      "zipHoody": {
+        "name": "Zip hoodie",
+        "description": "Organic zip-up hoodie with a large #play14 logo on the back."
+      },
+      "cap": {
+        "name": "Cap",
+        "description": "Black organic kids' baseball cap with a large #play14 logo on the front."
+      },
+      "mug": {
+        "name": "White mug",
+        "description": "White panoramic mug with an orange handle and rim, and the colourful #play14 logo wrapped around it."
+      },
+      "blackMug": {
+        "name": "Black mug",
+        "description": "Black panoramic mug with the colourful #play14 logo wrapped around it."
+      },
+      "bottle": {
+        "name": "Water bottle",
+        "description": "Insulated 500 ml stainless steel bottle with the colourful #play14 logo wrapped around it."
+      },
+      "beanie": {
+        "name": "Beanie",
+        "description": "Black winter beanie with the colourful #play14 logo embroidered on the cuff."
+      },
+      "socks": {
+        "name": "Socks",
+        "description": "Black tennis socks with a white band and the colourful #play14 logo."
+      }
+    }
   }
 }

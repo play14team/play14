@@ -42,6 +42,7 @@
     "articles": "Artigos",
     "thingsWeLike": "Coisas de que gostamos",
     "debriefingCube": "Debriefing cube",
+    "shop": "Loja",
     "about": "Sobre",
     "ourStory": "A nossa história",
     "ourValues": "Os nossos valores",
@@ -56,6 +57,7 @@
     "home": "Início",
     "about": "Sobre",
     "contact": "Contacto",
+    "shop": "Loja",
     "ourEvents": "Os nossos eventos",
     "ourPlayers": "Os nossos jogadores",
     "ourGames": "Os nossos jogos",
@@ -2435,5 +2437,52 @@
     "viewPhotos": "Ver fotografias",
     "jumpToYear": "Saltar para o ano",
     "highlights": "Destaques"
+  },
+  "shop": {
+    "title": "Produtos <logo></logo>",
+    "description": "Veste o teu amor pelo jogo. Tudo é impresso por encomenda pela Spreadshirt e enviado diretamente para ti.",
+    "buy": "Comprar na Spreadshirt",
+    "front": "Frente",
+    "back": "Costas",
+    "chooseView": "Escolhe uma vista: {name}",
+    "note": "A encomenda, o pagamento, os tamanhos e a entrega são tratados pela Spreadshirt. No site deles vês os preços na tua moeda.",
+    "products": {
+      "tShirt": {
+        "name": "T-shirt",
+        "description": "T-shirt preta com um pequeno logótipo #play14 no peito e um grande nas costas."
+      },
+      "hoody": {
+        "name": "Hoodie",
+        "description": "Hoodie preto com um grande logótipo #play14 à frente."
+      },
+      "zipHoody": {
+        "name": "Hoodie com fecho",
+        "description": "Hoodie biológico com fecho e um grande logótipo #play14 nas costas."
+      },
+      "cap": {
+        "name": "Boné",
+        "description": "Boné de basebol preto biológico para criança, com um grande logótipo #play14 à frente."
+      },
+      "mug": {
+        "name": "Caneca branca",
+        "description": "Caneca panorâmica branca com asa e rebordo cor de laranja e o logótipo colorido #play14 à volta."
+      },
+      "blackMug": {
+        "name": "Caneca preta",
+        "description": "Caneca panorâmica preta com o logótipo colorido #play14 à volta."
+      },
+      "bottle": {
+        "name": "Garrafa",
+        "description": "Garrafa térmica de aço inoxidável de 500 ml com o logótipo colorido #play14 à volta."
+      },
+      "beanie": {
+        "name": "Gorro",
+        "description": "Gorro de inverno preto com o logótipo colorido #play14 bordado na dobra."
+      },
+      "socks": {
+        "name": "Meias",
+        "description": "Meias de ténis pretas com uma faixa branca e o logótipo colorido #play14."
+      }
+    }
   }
 }
