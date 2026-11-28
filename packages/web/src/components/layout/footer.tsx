@@ -87,6 +87,9 @@ const Footer = async () => {
                 <li>
                   <I18nLink href="/contact">{tFooter("contact")}</I18nLink>
                 </li>
+                <li>
+                  <I18nLink href="/shop">{tFooter("shop")}</I18nLink>
+                </li>
               </ul>
             </div>
           </div>

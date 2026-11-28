@@ -63,6 +63,7 @@ function useNavigationItems(): NavItem[] {
         { label: t("testimonials"), href: "/events/testimonials" },
         { label: t("thingsWeLike"), href: "/likes" },
         { label: t("debriefingCube"), href: "/tools/debriefing-cube" },
+        { label: t("shop"), href: "/shop" },
       ],
     },
     {

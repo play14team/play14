@@ -9,9 +9,17 @@ interface LogoProps {
   height?: number
   className?: string
   priority?: boolean
+  /** Override when the logo stands in for text, e.g. "#play14" inside a heading. */
+  alt?: string
 }
 
-const Logo = ({ width = 180, height = 60, className, priority = false }: LogoProps) => {
+const Logo = ({
+  width = 180,
+  height = 60,
+  className,
+  priority = false,
+  alt = "play14 logo",
+}: LogoProps) => {
   const [mounted, setMounted] = useState(false)
   const { resolvedTheme } = useTheme()
 
@@ -30,7 +38,7 @@ const Logo = ({ width = 180, height = 60, className, priority = false }: LogoPro
   return (
     <Image
       src={src}
-      alt="play14 logo"
+      alt={alt}
       width={width}
       height={height}
       className={className}

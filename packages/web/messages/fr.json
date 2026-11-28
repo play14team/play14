@@ -42,6 +42,7 @@
     "articles": "Articles",
     "thingsWeLike": "Ce que nous aimons",
     "debriefingCube": "Cube de débriefing",
+    "shop": "Boutique",
     "about": "À propos",
     "ourStory": "Notre histoire",
     "ourValues": "Nos valeurs",
@@ -56,6 +57,7 @@
     "home": "Accueil",
     "about": "À propos",
     "contact": "Contact",
+    "shop": "Boutique",
     "ourEvents": "Nos événements",
     "ourPlayers": "Nos participants",
     "ourGames": "Nos jeux",
@@ -2435,5 +2437,52 @@
     "viewPhotos": "Voir les photos",
     "jumpToYear": "Aller à l'année",
     "highlights": "Temps forts"
+  },
+  "shop": {
+    "title": "Produits <logo></logo>",
+    "description": "Porte ton amour du jeu. Tout est imprimé à la demande par Spreadshirt et livré directement chez toi.",
+    "buy": "Acheter sur Spreadshirt",
+    "front": "Devant",
+    "back": "Dos",
+    "chooseView": "Choisis une vue : {name}",
+    "note": "La commande, le paiement, les tailles et la livraison sont gérés par Spreadshirt. Les prix sont affichés dans ta devise sur leur site.",
+    "products": {
+      "tShirt": {
+        "name": "T-shirt",
+        "description": "T-shirt noir avec un petit logo #play14 sur la poitrine et un grand dans le dos."
+      },
+      "hoody": {
+        "name": "Sweat à capuche",
+        "description": "Sweat à capuche noir avec un grand logo #play14 sur le devant."
+      },
+      "zipHoody": {
+        "name": "Veste à capuche zippée",
+        "description": "Veste à capuche zippée en coton bio avec un grand logo #play14 dans le dos."
+      },
+      "cap": {
+        "name": "Casquette",
+        "description": "Casquette de baseball noire en coton bio pour enfant, avec un grand logo #play14 sur le devant."
+      },
+      "mug": {
+        "name": "Mug blanc",
+        "description": "Mug panoramique blanc avec anse et bord orange, et le logo coloré #play14 tout autour."
+      },
+      "blackMug": {
+        "name": "Mug noir",
+        "description": "Mug panoramique noir avec le logo coloré #play14 tout autour."
+      },
+      "bottle": {
+        "name": "Gourde",
+        "description": "Gourde isotherme en inox de 500 ml avec le logo coloré #play14 tout autour."
+      },
+      "beanie": {
+        "name": "Bonnet",
+        "description": "Bonnet d'hiver noir avec le logo coloré #play14 brodé sur le revers."
+      },
+      "socks": {
+        "name": "Chaussettes",
+        "description": "Chaussettes de tennis noires avec une bande blanche et le logo coloré #play14."
+      }
+    }
   }
 }

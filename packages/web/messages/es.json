@@ -42,6 +42,7 @@
     "articles": "Artículos",
     "thingsWeLike": "Cosas que nos gustan",
     "debriefingCube": "Cubo de debriefing",
+    "shop": "Tienda",
     "about": "Acerca de",
     "ourStory": "Nuestra historia",
     "ourValues": "Nuestros valores",
@@ -56,6 +57,7 @@
     "home": "Inicio",
     "about": "Acerca de",
     "contact": "Contacto",
+    "shop": "Tienda",
     "ourEvents": "Nuestros eventos",
     "ourPlayers": "Nuestros participantes",
     "ourGames": "Nuestros juegos",
@@ -2435,5 +2437,52 @@
     "viewPhotos": "Ver fotos",
     "jumpToYear": "Ir al año",
     "highlights": "Momentos destacados"
+  },
+  "shop": {
+    "title": "Productos <logo></logo>",
+    "description": "Lleva tu amor por el juego. Todo lo imprime Spreadshirt bajo pedido y te lo envía directamente.",
+    "buy": "Comprar en Spreadshirt",
+    "front": "Delante",
+    "back": "Detrás",
+    "chooseView": "Elige una vista: {name}",
+    "note": "El pedido, el pago, las tallas y el envío los gestiona Spreadshirt. En su web verás los precios en tu moneda.",
+    "products": {
+      "tShirt": {
+        "name": "Camiseta",
+        "description": "Camiseta negra con un pequeño logo de #play14 en el pecho y uno grande en la espalda."
+      },
+      "hoody": {
+        "name": "Sudadera con capucha",
+        "description": "Sudadera negra con capucha y un gran logo de #play14 delante."
+      },
+      "zipHoody": {
+        "name": "Sudadera con cremallera",
+        "description": "Sudadera orgánica con capucha y cremallera, con un gran logo de #play14 en la espalda."
+      },
+      "cap": {
+        "name": "Gorra",
+        "description": "Gorra de béisbol negra orgánica para niños, con un gran logo de #play14 delante."
+      },
+      "mug": {
+        "name": "Taza blanca",
+        "description": "Taza panorámica blanca con asa y borde naranjas, y el logo colorido de #play14 alrededor."
+      },
+      "blackMug": {
+        "name": "Taza negra",
+        "description": "Taza panorámica negra con el logo colorido de #play14 alrededor."
+      },
+      "bottle": {
+        "name": "Botella",
+        "description": "Botella térmica de acero inoxidable de 500 ml con el logo colorido de #play14 alrededor."
+      },
+      "beanie": {
+        "name": "Gorro",
+        "description": "Gorro de invierno negro con el logo colorido de #play14 bordado en la vuelta."
+      },
+      "socks": {
+        "name": "Calcetines",
+        "description": "Calcetines de tenis negros con una franja blanca y el logo colorido de #play14."
+      }
+    }
   }
 }
