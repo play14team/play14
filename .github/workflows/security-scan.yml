@@ -94,7 +94,24 @@ jobs:
         # form-data, fast-uri, ip-address, nanoid, postcss, sharp,
         # brace-expansion, axios, lodash/lodash-es, browserslist, js-yaml,
         # nodemailer, adm-zip, http-cache-semantics, dompurify, markdown-it,
-        # follow-redirects, git-diff, ckeditor5) rather than ignored here.
+        # follow-redirects, git-diff, ckeditor5, cross-spawn, ws, tar)
+        # rather than ignored here.
+        # tar is the one override that crosses a major. @strapi/data-transfer
+        # and @strapi/cloud-cli both pin tar 7.5.22 exactly, and the whole
+        # 7.x line is covered by the extraction advisories (21 of them), so
+        # 8.x is the only patched target. The blast radius is narrower than
+        # it looks: data-transfer's only runtime use of `tar` is
+        # `new tar.Parser()` in its file *source* provider, i.e. `strapi
+        # import`. The export side writes archives with `tar-stream`, a
+        # different package this override does not touch. `tar.Pack` appears
+        # in data-transfer only as a type annotation. `new tar.Parser()` is
+        # still exported with the same shape in 8.x (checked against 7.5.22),
+        # and tar 8 keeps a CommonJS entry point, which data-transfer needs.
+        # `strapi import` has no automated coverage and a contract test is
+        # not practical — tar is not a dependency of packages/api and bun's
+        # isolated layout does not expose the transitive copy — so smoke-test
+        # a real restore when this pin changes. Drop the override once Strapi
+        # ships tar >=8.
         # ckeditor5 is forced from the ckeditor plugin's `~48.4.0` onto 48.5.x
         # for GHSA-rh54-vffm-5fvp (engine XSS); drop the override once
         # @_sh/strapi-plugin-ckeditor ships with >=48.5.1.
@@ -137,6 +154,32 @@ jobs:
         #   to formidable's default 20 MB `maxFieldsSize` for the multipart
         #   `data` field Strapi parses, as `strapi::body` sets no limits of its
         #   own. Drop once Strapi moves to zod >=4.6.6.
+        #   GHSA-x8j4-g9rr-8j87 — react-router polynomial-time ReDoS in
+        #   matchPath/matchRoutes trailing-slash handling. The fix is
+        #   react-router >=7.18.3, but packages/api pins react-router-dom to
+        #   ~6.30.x because the Strapi 5 admin requires React 18 and React
+        #   Router 6 (React 19 support is still an upstream RFC), so a flat
+        #   override onto 7.x would cross a major API boundary in the admin.
+        #   react-router only ever runs client-side in the admin panel, over
+        #   the route patterns the admin itself declares, for an already
+        #   authenticated admin user — the pathological patterns are not
+        #   attacker-supplied. The public site is Next.js and never loads it.
+        #   Drop once Strapi supports React 19 / React Router 7.
+        #   GHSA-cf2h-pxjq-68xw — minimatch quadratic compile time for long
+        #   wildcard patterns, a regression confined to the 11.0.0–11.0.6
+        #   line. The only copy in that range is @strapi/cloud-cli's exact
+        #   `11.0.1` pin, so no patched version exists inside its own range
+        #   and the undici-style in-place re-resolution has nothing to aim
+        #   at. A flat override is not an option either: minimatch 3.x is
+        #   still required by fork-ts-checker-webpack-plugin, shelljs/glob
+        #   and broadcast-channel/rimraf/glob, and minimatch >=5 dropped the
+        #   callable CJS default export those rely on (`module.exports` is an
+        #   object now), so forcing 11.x on them raises `minimatch is not a
+        #   function` at runtime in paths no test covers. @strapi/cloud-cli
+        #   only ships the `strapi cloud` commands, is never loaded by
+        #   `strapi start`, and we deploy to Clever Cloud — its glob patterns
+        #   are never attacker-supplied. Drop once Strapi moves
+        #   @strapi/cloud-cli to minimatch >=11.0.7.
         #
         # Dropped here because an override or bump has since fixed them, and a
         # stale ignore would mask a future advisory on the same package:
@@ -155,3 +198,5 @@ jobs:
           --ignore=GHSA-vfj7-8cjw-p6xm
           --ignore=GHSA-587h-7wmj-h5pm
           --ignore=GHSA-mrhx-c7xc-m3w5
+          --ignore=GHSA-x8j4-g9rr-8j87
+          --ignore=GHSA-cf2h-pxjq-68xw
