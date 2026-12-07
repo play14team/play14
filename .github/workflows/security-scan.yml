@@ -99,11 +99,19 @@ jobs:
         # tar is the one override that crosses a major. @strapi/data-transfer
         # and @strapi/cloud-cli both pin tar 7.5.22 exactly, and the whole
         # 7.x line is covered by the extraction advisories (21 of them), so
-        # 8.x is the only patched target. data-transfer touches tar through
-        # `tar.Pack` and `tar.Parser` only, and both are still exported with
-        # the same shape in 8.x — but `strapi export`/`strapi import` have no
-        # automated coverage, so smoke-test both against a real database when
-        # this pin changes. Drop the override once Strapi ships tar >=8.
+        # 8.x is the only patched target. The blast radius is narrower than
+        # it looks: data-transfer's only runtime use of `tar` is
+        # `new tar.Parser()` in its file *source* provider, i.e. `strapi
+        # import`. The export side writes archives with `tar-stream`, a
+        # different package this override does not touch. `tar.Pack` appears
+        # in data-transfer only as a type annotation. `new tar.Parser()` is
+        # still exported with the same shape in 8.x (checked against 7.5.22),
+        # and tar 8 keeps a CommonJS entry point, which data-transfer needs.
+        # `strapi import` has no automated coverage and a contract test is
+        # not practical — tar is not a dependency of packages/api and bun's
+        # isolated layout does not expose the transitive copy — so smoke-test
+        # a real restore when this pin changes. Drop the override once Strapi
+        # ships tar >=8.
         # ckeditor5 is forced from the ckeditor plugin's `~48.4.0` onto 48.5.x
         # for GHSA-rh54-vffm-5fvp (engine XSS); drop the override once
         # @_sh/strapi-plugin-ckeditor ships with >=48.5.1.
