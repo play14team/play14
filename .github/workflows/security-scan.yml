@@ -94,9 +94,27 @@ jobs:
         # form-data, fast-uri, ip-address, nanoid, postcss, sharp,
         # brace-expansion, axios, lodash/lodash-es, browserslist, js-yaml,
         # nodemailer, adm-zip, http-cache-semantics, dompurify, markdown-it,
-        # follow-redirects, git-diff, ckeditor5, cross-spawn, ws, tar)
-        # rather than ignored here.
-        # tar is the one override that crosses a major. @strapi/data-transfer
+        # follow-redirects, git-diff, ckeditor5, cross-spawn, ws, tar,
+        # domutils, es-toolkit, parse5) rather than ignored here.
+        # domutils, es-toolkit and parse5 were added together for
+        # GHSA-42h4-gpjh-8xhf + GHSA-67qx-9g9r-35qr (domutils DoS),
+        # GHSA-mc5p-3gj7-h877 (es-toolkit compat template injection) and
+        # GHSA-wp8c-jm64-5g84 (parse5 DoS). None could be re-resolved in
+        # place the way undici was, because no patched release exists inside
+        # the consumers' ranges: domutils 3.2.2 is the last 3.x and 4.0.3 was
+        # never published, and parse5 7.3.0 is the last 7.x, so both patched
+        # lines sit across a major. es-toolkit is a minor (1.52.0 -> 1.54.0)
+        # but ~40 @ckeditor/* packages pin 1.52.0 exactly, so it needs the
+        # override too. All three were already present in the tree at the
+        # patched version alongside the vulnerable one, so the override only
+        # drops the duplicate vulnerable copy -- the lockfile diff is
+        # removals only, no package added. Verified by lint, check, both
+        # typechecks, 928 unit tests (including the 27 sanitize and 9
+        # html-content tests that exercise the domutils path under
+        # sanitize-html), the Strapi admin build, and the web bundle
+        # compiling. Drop each override once its consumers ship the patched
+        # line themselves.
+        # tar is the other override that crosses a major. @strapi/data-transfer
         # and @strapi/cloud-cli both pin tar 7.5.22 exactly, and the whole
         # 7.x line is covered by the extraction advisories (21 of them), so
         # 8.x is the only patched target. The blast radius is narrower than
