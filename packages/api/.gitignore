@@ -129,3 +129,8 @@ src/extensions/documentation/documentation
 *.parameters.json
 
 **/dist
+# Emitted by `strapi build` from 5.68 onward. It hard-codes absolute paths
+# (/home/<user>/...) and bun's per-install content hashes, so it is specific
+# to the machine that built it and must never be tracked. app.js and
+# index.html alongside it contain no absolute paths and stay tracked.
+.strapi/client/styles.css
